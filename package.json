@@ -1,5 +1,5 @@
 {
-  "name": "gmail-newsletter",
+  "name": "newsletter-board",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -38,5 +38,11 @@
     "typescript": "^5.8.3",
     "vite": "^6.2.5",
     "vitest": "^3.1.1"
+  },
+  "license": "MIT",
+  "author": "Manuel Bieh",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/manuelbieh/newsletter-board.git"
   }
 }
